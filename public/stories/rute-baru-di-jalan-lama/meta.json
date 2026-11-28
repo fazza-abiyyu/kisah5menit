@@ -1,0 +1,48 @@
+{
+  "id": "story-1795906977318",
+  "slug": "rute-baru-di-jalan-lama",
+  "title": "Rute Baru di Jalan Lama",
+  "genre": "adventure ringan",
+  "theme": "Menemukan kebahagiaan dan keajaiban dalam menjelajahi sudut-sudut kota yang selama ini terlewatkan, mengubah rutinitas menjadi petualangan pribadi yang menyenangkan.",
+  "tone": "ceria hangat",
+  "language": "id-mixed",
+  "created_at": "2026-11-28T23:02:57.318Z",
+  "updated_at": "2026-11-28T23:02:57.318Z",
+  "status": "published",
+  "tags": [
+    "kurir",
+    "petualangan kota",
+    "penemuan diri",
+    "seniman jalanan",
+    "taman komunitas",
+    "rutinitas",
+    "inspirasi",
+    "feel-good",
+    "urban exploration",
+    "Indonesia"
+  ],
+  "cover": {
+    "prompt": "A lone delivery motorcycle, laden with packages, navigating a familiar city pathway during the warm golden hour. The rider is a gentle silhouette, integrated into the expansive urban backdrop. The scene features a blend of diverse city structures, from lively street-level establishments to modern high-rise buildings, receding into a soft-focus depth. The lighting is naturally warm and inviting, highlighting a sense of consistent, everyday journeys. A humble, practical meal item like an instant noodle cup rests subtly on an urban surface nearby, symbolizing routine. Cinematic composition, rule of thirds, shallow depth of field, environmental shot.",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/rute-baru-di-jalan-lama/cover.png"
+  },
+  "meta": {
+    "plan_summary": "A bored delivery courier discovers a hidden community garden and a street artist by following an unusual sign, transforming his mundane routine into a joyful personal adventure and finding new appreciation for his city.",
+    "target_emotion": "Joyful wonder and renewed optimism",
+    "reading_time_minutes": 7,
+    "keywords": [
+      "cerita pendek",
+      "petualangan ringan",
+      "kurir kota",
+      "inspirasi harian",
+      "taman tersembunyi",
+      "seniman",
+      "optimisme",
+      "rutinitas",
+      "penemuan",
+      "Jakarta",
+      "indonesian story"
+    ]
+  }
+}
