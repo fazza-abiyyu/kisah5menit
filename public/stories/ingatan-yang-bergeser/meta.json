@@ -1,0 +1,44 @@
+{
+  "id": "story-1796111889802",
+  "slug": "ingatan-yang-bergeser",
+  "title": "Ingatan yang Bergeser",
+  "genre": "psychological",
+  "theme": "Sebuah eksplorasi mendalam tentang ketidakpastian memori dan bagaimana persepsi kita sendiri bisa menjadi sumber ketegangan, membuat seseorang mempertanyakan realitas personalnya.",
+  "tone": "tegang ringan",
+  "language": "id-mixed",
+  "created_at": "2026-12-01T07:58:09.802Z",
+  "updated_at": "2026-12-01T07:58:09.802Z",
+  "status": "published",
+  "tags": [
+    "psikologis",
+    "memori",
+    "persepsi",
+    "ketegangan",
+    "realitas",
+    "misteri",
+    "apartemen",
+    "monolog internal",
+    "Indonesia"
+  ],
+  "cover": {
+    "prompt": "Minimalist studio apartment interior bathed in gentle, soft morning light. Focus on clean lines and a peaceful atmosphere. A closed laptop rests on a simple, uncluttered desk, subtly illuminated. Neatly arranged sofa cushions are visible in the foreground, suggesting order. An empty ceramic coffee cup sits on a kitchen counter in the background, softly blurred by a shallow depth of field. The composition utilizes the rule of thirds, conveying a sense of quiet completion and serenity after effort.",
+    "style": "Minimalist composition, strong silhouettes, gentle lighting",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/ingatan-yang-bergeser/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Mia, seorang desainer grafis lepas, mulai merasakan keganjilan berulang di apartemennya. Awalnya ia mengira lupa, lalu curiga ada gangguan eksternal, atau bahkan pikirannya sendiri. Puncaknya, ia menemukan catatan lama yang mendokumentasikan kejadian persis yang baru saja dialaminya beberapa minggu sebelumnya, tanpa ia ingat sedikit pun. Realisasi ini mengungkap ketidakstabilan memorinya, meninggalkan Mia dalam ketidakpastian mendalam tentang realitas dan dirinya.",
+    "target_emotion": "Ketegangan psikologis, kebingungan, dan kecemasan akan realitas diri.",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "cerita psikologis",
+      "gangguan memori",
+      "ketidakpastian realitas",
+      "short story",
+      "fiksi Indonesia",
+      "suspense ringan",
+      "psikologi kognitif",
+      "self-doubt"
+    ]
+  }
+}

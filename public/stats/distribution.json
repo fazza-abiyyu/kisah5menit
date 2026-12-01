@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T23:03:18.349Z",
-  "total_stories": 347,
+  "last_updated": "2026-12-01T07:58:31.698Z",
+  "total_stories": 348,
   "genres": {
     "thriller ringan": 38,
     "slice of life": 38,
@@ -11,7 +11,7 @@
     "mystery ringan": 38,
     "drama keluarga": 38,
     "adventure ringan": 38,
-    "psychological": 37
+    "psychological": 38
   },
   "tones": {
     "misterius ringan": 43,
@@ -22,13 +22,13 @@
     "humoris sinis": 43,
     "tenang reflektif": 43,
     "ceria hangat": 43,
-    "tegang ringan": 42
+    "tegang ringan": 43
   },
   "settings": {
     "retail": 48,
     "home": 22,
     "outdoor": 23,
-    "urban": 25,
+    "urban": 26,
     "other": 132,
     "transportation": 30,
     "office": 23,
