@@ -1,0 +1,39 @@
+{
+  "id": "story-1796324799247",
+  "slug": "kardus-tua-di-bawah-tangga",
+  "title": "Kardus Tua di Bawah Tangku",
+  "genre": "slice of life",
+  "theme": "Menemukan kembali barang-barang masa kecil yang memicu kenangan hangat dan mengajarkan arti menghargai proses tumbuh.",
+  "tone": "optimis pelan",
+  "language": "id-mixed",
+  "created_at": "2026-12-03T19:06:39.247Z",
+  "updated_at": "2026-12-03T19:06:39.247Z",
+  "status": "published",
+  "tags": [
+    "nostalgia",
+    "slice of life",
+    "masa kecil",
+    "pustakawan",
+    "kenangan",
+    "cerpen"
+  ],
+  "cover": {
+    "prompt": "An old dusty cardboard box half-hidden under a rustic wooden staircase in a quiet vintage library, illuminated by warm golden afternoon sunbeams streaming through tall windows, floating dust motes dancing in the air, surrounded by faded maps and old encyclopedias, evoking a strong sense of nostalgia and gentle intrigue",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/kardus-tua-di-bawah-tangga/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang pustakawan menemukan kardus masa kecil di bawah tangga gudang, bernostalgia melalui benda-benda lama, menemukan buku harian dengan pesan penyemangat, dan kembali bekerja dengan semangat baru.",
+    "target_emotion": "Nostalgia hangat dan ketenangan optimis",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "cerita pendek",
+      "nostalgia masa kecil",
+      "pustakawan",
+      "buku harian",
+      "slice of life indonesia",
+      "kenangan lama"
+    ]
+  }
+}
