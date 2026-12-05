@@ -1,0 +1,37 @@
+{
+  "id": "story-1796513450457",
+  "slug": "warisan-kucing-pemarah",
+  "title": "Warisan Kucing Pemarah",
+  "genre": "dark comedy",
+  "theme": "Seseorang yang mendapati dirinya mewarisi seekor kucing pemarah milik paman eksentrik harus menghadapi kenyataan pahit bahwa hewan tersebut mungkin jauh lebih cerdas dan menghakimi daripada dirinya sendiri.",
+  "tone": "humoris sinis",
+  "language": "id-mixed",
+  "created_at": "2026-12-05T23:30:50.457Z",
+  "updated_at": "2026-12-05T23:30:50.457Z",
+  "status": "published",
+  "tags": [
+    "dark comedy",
+    "kucing pemarah",
+    "fiksi urban",
+    "komedi situasi",
+    "cerpen"
+  ],
+  "cover": {
+    "prompt": "A living room interior featuring an oversized, unfinished metal pipe cage structure standing in the center, soft warm afternoon sunlight filtering through a nearby window, a stray wrench resting on the wooden floorboards, gentle atmospheric indoor lighting, minimalist composition focusing on domestic objects and architecture",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/warisan-kucing-pemarah/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Leo mewarisi apartemen sempit dan seekor kucing Persia hitam bernama Pangeran dari pamannya yang eksentrik. Alih-alih mendapatkan harta, Leo harus menghadapi kucing yang sangat cerdas, sinis, dan hobi menghakimi gaya hidupnya yang berantakan.",
+    "target_emotion": "Geli, sinis, dan terhibur dengan dinamika satir kehidupan urban",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "dark comedy",
+      "kucing warisan",
+      "paman eksentrik",
+      "kehidupan apartemen",
+      "sindiran urban"
+    ]
+  }
+}
