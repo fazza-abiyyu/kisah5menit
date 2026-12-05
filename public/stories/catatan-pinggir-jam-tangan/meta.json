@@ -1,0 +1,37 @@
+{
+  "id": "story-1796429808506",
+  "slug": "catatan-pinggir-jam-tangan",
+  "title": "Catatan Pinggir Jam Tangan",
+  "genre": "romance subtle",
+  "theme": "Belajar memahami bahasa kasih sayang yang tak terucap dari seseorang yang kaku melalui benda-benda kecil yang tertinggal di ruang tamu.",
+  "tone": "introspektif menenangkan",
+  "language": "id-mixed",
+  "created_at": "2026-12-05T00:16:48.506Z",
+  "updated_at": "2026-12-05T00:16:48.506Z",
+  "status": "published",
+  "tags": [
+    "romance",
+    "subtle",
+    "hubungan",
+    "reflektif",
+    "keluarga"
+  ],
+  "cover": {
+    "prompt": "A vintage wooden table in a sunlit living room with floating dust motes visible in a warm light beam, a classic black leather strap timepiece resting calmly in the center, nostalgic interior setting, soft focus background with an old fabric sofa and faded oriental rug",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/catatan-pinggir-jam-tangan/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang istri menemukan jam tangan suaminya yang rusak di ruang tamu orang tua dan menyadari ukiran tanggal masa lalu yang menyimpan penyesalan sunyi.",
+    "target_emotion": "Kehangatan, empati, dan kelegaan emosional",
+    "reading_time_minutes": 4,
+    "keywords": [
+      "cerpen romantis",
+      "bahasa kasih",
+      "pernikahan",
+      "empati domestik",
+      "sastra Indonesia"
+    ]
+  }
+}

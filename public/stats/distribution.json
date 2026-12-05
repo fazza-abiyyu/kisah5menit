@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-03T19:06:54.069Z",
-  "total_stories": 349,
+  "last_updated": "2026-12-05T00:16:59.665Z",
+  "total_stories": 350,
   "genres": {
     "thriller ringan": 38,
     "slice of life": 39,
     "fantasy urban": 6,
-    "romance subtle": 38,
+    "romance subtle": 39,
     "sci-fi ringan": 38,
     "dark comedy": 38,
     "mystery ringan": 38,
@@ -16,7 +16,7 @@
   "tones": {
     "misterius ringan": 43,
     "melankolis lembut": 43,
-    "introspektif menenangkan": 43,
+    "introspektif menenangkan": 44,
     "optimis pelan": 44,
     "surreal": 4,
     "humoris sinis": 43,
@@ -29,7 +29,7 @@
     "home": 22,
     "outdoor": 23,
     "urban": 26,
-    "other": 133,
+    "other": 134,
     "transportation": 30,
     "office": 23,
     "cultural": 22,
