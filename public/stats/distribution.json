@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T23:31:01.958Z",
-  "total_stories": 351,
+  "last_updated": "2026-12-06T23:40:53.052Z",
+  "total_stories": 352,
   "genres": {
-    "thriller ringan": 38,
+    "thriller ringan": 39,
     "slice of life": 39,
     "fantasy urban": 6,
     "romance subtle": 39,
@@ -22,7 +22,7 @@
     "humoris sinis": 44,
     "tenang reflektif": 43,
     "ceria hangat": 43,
-    "tegang ringan": 43
+    "tegang ringan": 44
   },
   "settings": {
     "retail": 48,
@@ -31,7 +31,7 @@
     "urban": 26,
     "other": 135,
     "transportation": 30,
-    "office": 23,
+    "office": 24,
     "cultural": 22,
     "night": 22
   }

@@ -1,0 +1,37 @@
+{
+  "id": "story-1796600442953",
+  "slug": "sinyal-hilang-di-lantai-tiga",
+  "title": "Sinyal Hilang di Lantai Tiga",
+  "genre": "thriller ringan",
+  "theme": "Menelusuri kebenaran tersembunyi di balik gangguan sistem kantor yang tampak biasa namun menyimpan rahasia besar.",
+  "tone": "tegang ringan",
+  "language": "id-mixed",
+  "created_at": "2026-12-06T23:40:42.953Z",
+  "updated_at": "2026-12-06T23:40:42.953Z",
+  "status": "published",
+  "tags": [
+    "thriller",
+    "misteri kantor",
+    "teknisi jaringan",
+    "ketegangan",
+    "fiksi pendek"
+  ],
+  "cover": {
+    "prompt": "A modern server room at night, glowing blue and green indicator lights on server racks, a laptop open on a metal desk displaying lines of code, a digital clock reading 2:14, cool blue tones contrasted with warm desk lamp illumination, cinematic composition, shallow depth of field",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/sinyal-hilang-di-lantai-tiga/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang teknisi jaringan shift malam menemukan anomali trafik data dari lantai tiga gedung arsip yang seharusnya kosong, membawanya menemukan dokumen rahasia korporasi lama dan bahaya yang mengintai.",
+    "target_emotion": "Ketegangan ringan dan rasa penasaran",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "thriller kantor",
+      "teknisi jaringan",
+      "misteri korporasi",
+      "cerita pendek tegang",
+      "sinyal hilang"
+    ]
+  }
+}
