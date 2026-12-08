@@ -1,0 +1,38 @@
+{
+  "id": "story-1796709001889",
+  "slug": "gema-frekuensi-kosong",
+  "title": "Gema Frekuensi Kosong",
+  "genre": "sci-fi ringan",
+  "theme": "Menghadapi kesepian di rumah dengan bantuan teknologi usang yang merekam memori masa lalu.",
+  "tone": "melankolis lembut",
+  "language": "id-mixed",
+  "created_at": "2026-12-08T05:50:01.889Z",
+  "updated_at": "2026-12-08T05:50:01.889Z",
+  "status": "published",
+  "tags": [
+    "sci-fi",
+    "fiksi ilmiah",
+    "melankolis",
+    "radio antik",
+    "perjalanan waktu",
+    "cerpen"
+  ],
+  "cover": {
+    "prompt": "A dusty attic interior bathed in the pale orange glow of a late afternoon sky filtering through a grimy window. In the foreground, an old vintage wooden tube radio rests quietly among stacks of vintage magazines and tangled copper wires, capturing a nostalgic and serene atmosphere.",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/gema-frekuensi-kosong/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang teknisi menemukan radio tabung tua di loteng yang menangkap suara ibunya dari masa depan, memperingatkan bahaya esok hari dan membawanya pada dilema takdir serta kedamaian.",
+    "target_emotion": "Melankolis, haru, dan rasa tenang yang mendalam.",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "radio antik",
+      "teknisi barang usang",
+      "pesan dari masa depan",
+      "kesepian rumah",
+      "cerpen sci-fi emosional"
+    ]
+  }
+}
