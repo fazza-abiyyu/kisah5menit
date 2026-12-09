@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T05:50:23.228Z",
-  "total_stories": 353,
+  "last_updated": "2026-12-09T02:57:13.403Z",
+  "total_stories": 354,
   "genres": {
     "thriller ringan": 39,
     "slice of life": 39,
@@ -8,13 +8,13 @@
     "romance subtle": 39,
     "sci-fi ringan": 39,
     "dark comedy": 39,
-    "mystery ringan": 38,
+    "mystery ringan": 39,
     "drama keluarga": 38,
     "adventure ringan": 38,
     "psychological": 38
   },
   "tones": {
-    "misterius ringan": 43,
+    "misterius ringan": 44,
     "melankolis lembut": 44,
     "introspektif menenangkan": 44,
     "optimis pelan": 44,
@@ -33,6 +33,6 @@
     "transportation": 30,
     "office": 24,
     "cultural": 22,
-    "night": 22
+    "night": 23
   }
 }
