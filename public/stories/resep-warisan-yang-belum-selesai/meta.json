@@ -1,0 +1,37 @@
+{
+  "id": "story-1796886645261",
+  "slug": "resep-warisan-yang-belum-selesai",
+  "title": "Resep Warisan yang Belum Selesai",
+  "genre": "drama keluarga",
+  "theme": "Menemukan kembali kehangatan hubungan keluarga yang merenggang melalui proses memasak hidangan tradisional yang sarat makna dan kenangan masa lalu.",
+  "tone": "tenang reflektif",
+  "language": "id-mixed",
+  "created_at": "2026-12-10T07:10:45.261Z",
+  "updated_at": "2026-12-10T07:10:45.261Z",
+  "status": "published",
+  "tags": [
+    "drama keluarga",
+    "kuliner tradisional",
+    "rekonsiliasi",
+    "kenangan masa lalu",
+    "soto banjar"
+  ],
+  "cover": {
+    "prompt": "An open wooden kitchen drawer with a weathered moss-green faux-leather bound notebook nestled among old yellowed linen cloths, soft overcast daylight streaming through a nearby window, dust motes floating gently in the air, nostalgic indoor setting with peeling white walls and vintage teak wood texture",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/resep-warisan-yang-belum-selesai/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Dua saudara kandung yang renggang menemukan buku resep mendiang ibu mereka di rumah tua, dan melalui proses memasak soto bersama, mereka berhasil menyembuhkan luka masa lalu dan memperbaiki hubungan.",
+    "target_emotion": "Tenang, hangat, dan menyentuh hati",
+    "reading_time_minutes": 7,
+    "keywords": [
+      "cerpen keluarga",
+      "resep warisan",
+      "soto banjar",
+      "drama keluarga indonesia",
+      "rekonsiliasi keluarga"
+    ]
+  }
+}
