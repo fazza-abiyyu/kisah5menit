@@ -1,0 +1,38 @@
+{
+  "id": "story-1796978507172",
+  "slug": "ekspedisi-lorong-buku-bekas",
+  "title": "Ekspedisi Lorong Buku Bekas",
+  "genre": "adventure ringan",
+  "theme": "Menemukan peta rahasia di dalam ensiklopedia tua memicu petualangan kecil menyusuri sudut-sudut kota yang terlupakan.",
+  "tone": "ceria hangat",
+  "language": "id-mixed",
+  "created_at": "2026-12-11T08:41:47.172Z",
+  "updated_at": "2026-12-11T08:41:47.172Z",
+  "status": "published",
+  "tags": [
+    "petualangan",
+    "peta rahasia",
+    "toko buku bekas",
+    "pasar tradisional",
+    "nostalgia",
+    "kapsul waktu"
+  ],
+  "cover": {
+    "prompt": "A cozy corner of a vintage bookstore filled with towering stacks of aged paper books, gentle golden morning sunlight streaming through a dusty window, floating dust motes in the air, warm wooden bookshelves, nostalgic atmosphere",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/ekspedisi-lorong-buku-bekas/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang pustakawan muda menemukan peta rahasia di dalam ensiklopedia tua yang membawanya berpetualang di pasar tradisional dan mempertemukannya kembali dengan pemilik kapsul waktu masa lalu.",
+    "target_emotion": "hangat dan ceria",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "peta rahasia",
+      "toko buku bekas",
+      "kapsul waktu",
+      "pasar tradisional",
+      "petualangan ringan"
+    ]
+  }
+}
