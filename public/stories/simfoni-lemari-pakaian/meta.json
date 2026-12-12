@@ -1,0 +1,37 @@
+{
+  "id": "story-1797065896755",
+  "slug": "simfoni-lemari-pakaian",
+  "title": "Simfoni Lemari Pakaian",
+  "genre": "psychological",
+  "theme": "Menghadapi kecemasan masa lalu melalui proses merapikan tumpukan barang lama di kamar tidur sendiri.",
+  "tone": "optimis pelan",
+  "language": "id-mixed",
+  "created_at": "2026-12-12T08:58:16.755Z",
+  "updated_at": "2026-12-12T08:58:16.755Z",
+  "status": "published",
+  "tags": [
+    "psikologis",
+    "kecemasan",
+    "refleksi",
+    "kehidupan",
+    "kamar tidur"
+  ],
+  "cover": {
+    "prompt": "A cozy small studio apartment interior illuminated by warm golden hour sunlight streaming through a window. A tall stack of brown cardboard delivery boxes reaches towards the ceiling in the corner, resting on a worn fluffy rug. Dust motes dance in the gentle light rays, creating a nostalgic and contemplative atmosphere.",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain, nostalgic feel",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/simfoni-lemari-pakaian/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang desainer grafis merapikan tumpukan kardus masa lalu di kamarnya, menghadapi kecemasan dan ekspektasi orang tua, hingga akhirnya menemukan kembali diari masa kecil dan kedamaian batin.",
+    "target_emotion": "Ketenangan dan refleksi diri",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "overthinking",
+      "kesehatan mental",
+      "kecemasan",
+      "refleksi diri",
+      "merapikan kamar"
+    ]
+  }
+}
