@@ -1,0 +1,37 @@
+{
+  "id": "story-1797145558007",
+  "slug": "warisan-suara-di-antara-deretan-topeng",
+  "title": "Warisan Suara di Antara Deretan Topeng",
+  "genre": "slice of life",
+  "theme": "Seorang pembuat topeng tradisional menemukan kembali makna regenerasi saat seorang anak muda menolak untuk sekadar meniru.",
+  "tone": "introspektif menenangkan",
+  "language": "id-mixed",
+  "created_at": "2026-12-13T07:05:58.007Z",
+  "updated_at": "2026-12-13T07:05:58.007Z",
+  "status": "published",
+  "tags": [
+    "topeng tradisional",
+    "seni budaya",
+    "regenerasi",
+    "filsafat hidup",
+    "sastra indonesia"
+  ],
+  "cover": {
+    "prompt": "An artistic arrangement of traditional wooden carved masks hanging on a rustic gallery wall, illuminated by warm golden hour sunlight streaming through glass roof tiles, creating glowing lines across the mahogany surfaces, surrounded by soft textures of wood shavings and natural materials, vintage atmosphere, gentle indoor lighting",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/warisan-suara-di-antara-deretan-topeng/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang pembuat topeng tradisional menghadapi konflik batin ketika pemagang mudanya menghadirkan sentuhan kontemporer pada karya seni ukir, hingga akhirnya menyadari pentingnya evolusi dalam tradisi.",
+    "target_emotion": "kontemplatif, haru, damai",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "topeng tradisional",
+      "seni ukir",
+      "budaya indonesia",
+      "filosofi tradisi",
+      "cerpen slice of life"
+    ]
+  }
+}
