@@ -1,0 +1,37 @@
+{
+  "id": "story-1797232433306",
+  "slug": "gema-ketukan-palu-di-kios-barang-seni",
+  "title": "Gema Ketukan Palu di Kios Barang Seni",
+  "genre": "romance subtle",
+  "theme": "Menemukan ketertarikan tersembunyi pada seseorang melalui diskusi tentang asal-usul barang antik di pasar loak tradisional.",
+  "tone": "humoris sinis",
+  "language": "id-mixed",
+  "created_at": "2026-12-14T07:13:53.306Z",
+  "updated_at": "2026-12-14T07:13:53.306Z",
+  "status": "published",
+  "tags": [
+    "romance",
+    "pasar loak",
+    "barang antik",
+    "humor",
+    "kurator"
+  ],
+  "cover": {
+    "prompt": "An atmospheric traditional Indonesian art market interior filled with antique wooden artifacts, old manuscripts, and brass objects, illuminated by warm afternoon sunlight filtering through large vintage windows after a gentle rain, dust motes dancing in the sunbeams, rich textures of aged wood and woven textiles, nostalgic ambiance",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/gema-ketukan-palu-di-kios-barang-seni/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang kurator muda idealis berdebat sengit dengan penjaga kios pasar loak yang sinis saat menawar patung kayu berdebu, yang ternyata menyimpan ukiran inisial masa lalu keluarga mereka.",
+    "target_emotion": "Gemas, penasaran, dan romantis tipis",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "romance subtle",
+      "pasar seni",
+      "kurator",
+      "barang antik",
+      "cerpen romantis"
+    ]
+  }
+}
