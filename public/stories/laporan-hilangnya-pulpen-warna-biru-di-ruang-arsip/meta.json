@@ -1,0 +1,37 @@
+{
+  "id": "story-1797464209588",
+  "slug": "laporan-hilangnya-pulpen-warna-biru-di-ruang-arsip",
+  "title": "Laporan Hilangnya Pulpen Warna Biru di Ruang Arsip",
+  "genre": "thriller ringan",
+  "theme": "Sebuah investigasi kecil di kantor pos tua mengungkap rahasia absurd tentang kebiasaan rahasia para pegawai senior.",
+  "tone": "tegang ringan",
+  "language": "id-mixed",
+  "created_at": "2026-12-16T23:36:49.588Z",
+  "updated_at": "2026-12-16T23:36:49.588Z",
+  "status": "published",
+  "tags": [
+    "thriller ringan",
+    "kantor pos",
+    "misteri kantor",
+    "komedi absurd",
+    "fiksi pendek"
+  ],
+  "cover": {
+    "prompt": "An old vintage wall clock showing two minutes past two inside a quiet historical archive room filled with rows of paper documents and wooden furniture, soft ambient lighting filtering through a dusty window, atmospheric interior perspective, vintage aesthetic",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/laporan-hilangnya-pulpen-warna-biru-di-ruang-arsip/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang arsiparis teliti menginterogasi rekan kerjanya seperti detektif noir setelah pulpen birunya hilang, yang berujung pada pengakuan konyol dari pegawai magang.",
+    "target_emotion": "Tegang ringan yang berubah menjadi komedi absurd dan kelegaan",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "thriller ringan",
+      "cerita pendek humor",
+      "kantor pos",
+      "detektif amatir",
+      "fiksi indonesia"
+    ]
+  }
+}
