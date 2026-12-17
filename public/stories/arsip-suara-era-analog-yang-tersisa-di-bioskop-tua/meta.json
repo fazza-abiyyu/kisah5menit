@@ -1,0 +1,38 @@
+{
+  "id": "story-1797543222582",
+  "slug": "arsip-suara-era-analog-yang-tersisa-di-bioskop-tua",
+  "title": "Arsip Suara Era Analog yang Tersisa di Bioskop Tua",
+  "genre": "sci-fi ringan",
+  "theme": "Menjelajahi bagaimana teknologi masa lalu yang terbengkalai masih menyimpan rekaman memori emosional manusia dalam bentuk frekuensi elektromagnetik yang aneh.",
+  "tone": "melankolis lembut",
+  "language": "id-mixed",
+  "created_at": "2026-12-17T21:33:42.581Z",
+  "updated_at": "2026-12-17T21:33:42.581Z",
+  "status": "published",
+  "tags": [
+    "sci-fi ringan",
+    "nostalgia",
+    "memori",
+    "analog",
+    "bioskop tua",
+    "melankolis"
+  ],
+  "cover": {
+    "prompt": "An abandoned grand vintage cinema hall, rows of dusty red velvet seats facing a large weathered screen, soft ambient light glowing from a hidden source, nostalgic atmosphere, vintage architectural details, cinematic composition with shallow depth of field",
+    "style": "Cinematic photography, vintage film grain, warm nostalgic color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/arsip-suara-era-analog-yang-tersisa-di-bioskop-tua/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang teknisi museum menemukan proyektor tua yang memancarkan rekaman suara masa kecilnya yang hilang, membawanya pada dilema emosional untuk menghapus atau menerima kenangan tersebut.",
+    "target_emotion": "Melankolis, haru, dan kedamaian batin",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "sci-fi ringan",
+      "cerita pendek",
+      "bioskop tua",
+      "memori masa lalu",
+      "nostalgia analog"
+    ]
+  }
+}
