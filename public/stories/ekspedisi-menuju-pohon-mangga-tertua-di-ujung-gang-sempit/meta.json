@@ -1,0 +1,37 @@
+{
+  "id": "story-1797978796582",
+  "slug": "ekspedisi-menuju-pohon-mangga-tertua-di-ujung-gang-sempit",
+  "title": "Ekspedisi Menuju Pohon Mangga Tertua di Ujung Gang Sempit",
+  "genre": "adventure ringan",
+  "theme": "Menemukan keajaiban tersembunyi di sudut kota yang diabaikan melalui sebuah perjalanan eksplorasi kecil penuh kejutan masa kecil.",
+  "tone": "ceria hangat",
+  "language": "id-mixed",
+  "created_at": "2026-12-22T22:33:16.582Z",
+  "updated_at": "2026-12-22T22:33:16.582Z",
+  "status": "published",
+  "tags": [
+    "adventure",
+    "petualangan anak",
+    "cerita pendek",
+    "nostalgia",
+    "perkotaan"
+  ],
+  "cover": {
+    "prompt": "Warm golden hour sunlight filtering through dust motes inside a cluttered tropical garage, vintage objects and old boxes bathed in a nostalgic orange glow, cinematic composition with shallow depth of field, evoking a sense of discovery and relaxed Sunday afternoon atmosphere",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain, nostalgic feel",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/ekspedisi-menuju-pohon-mangga-tertua-di-ujung-gang-sempit/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Dua kakak beradik menemukan peta usang di garasi dan menjelajahi labirin gang sempit perkotaan untuk mencari pohon mangga legendaris.",
+    "target_emotion": "Ceria, hangat, dan bernostalgia tentang petualangan masa kecil.",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "ekspedisi gang",
+      "pohon mangga",
+      "petualangan anak",
+      "cerita pendek kasual",
+      "suasana perkotaan"
+    ]
+  }
+}
