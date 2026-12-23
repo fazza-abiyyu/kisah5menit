@@ -1,0 +1,39 @@
+{
+  "id": "story-1798064397767",
+  "slug": "langkah-ganjil-di-lintasan-pagi",
+  "title": "Langkah Ganjil di Lintasan Pagi",
+  "genre": "psychological",
+  "theme": "Menghadapi kecemasan sosial dan membebaskan diri dari rasa takut dinilai orang lain melalui kesadaran penuh saat berjalan pagi.",
+  "tone": "optimis pelan",
+  "language": "id-mixed",
+  "created_at": "2026-12-23T22:19:57.767Z",
+  "updated_at": "2026-12-23T22:19:57.767Z",
+  "status": "published",
+  "tags": [
+    "kecemasan sosial",
+    "overthinking",
+    "mindfulness",
+    "refleksi diri",
+    "pagi hari",
+    "kesehatan mental"
+  ],
+  "cover": {
+    "prompt": "Cinematic wide shot of a misty city park pathway at early morning sunrise, golden hour light filtering through tall green trees, long peaceful shadows on a dew-covered jogging track, empty running path, tranquil urban nature scene, soft focus background with distant modern buildings",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/langkah-ganjil-di-lintasan-pagi/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang desainer grafis yang mengalami kecemasan sosial dan overthinking saat berjalan pagi menemukan ketenangan dan kebebasan mental melalui momen sederhana bersama seorang anak kecil.",
+    "target_emotion": "menenangkan",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "kecemasan sosial",
+      "overthinking",
+      "mindfulness",
+      "jalan pagi",
+      "kesehatan mental",
+      "cerita pendek reflektif"
+    ]
+  }
+}
