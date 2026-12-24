@@ -1,0 +1,37 @@
+{
+  "id": "story-1798150543504",
+  "slug": "satu-keranjang-pakaian-lipat-milik-tetangga-sebelah",
+  "title": "Satu Keranjang Pakaian Lipat Milik Tetangga Sebelah",
+  "genre": "slice of life",
+  "theme": "Membangun hubungan tulus antar tetangga melalui kepedulian kecil terhadap hal-hal remeh di sekitar.",
+  "tone": "introspektif menenangkan",
+  "language": "id-mixed",
+  "created_at": "2026-12-24T22:15:43.504Z",
+  "updated_at": "2026-12-24T22:15:43.504Z",
+  "status": "published",
+  "tags": [
+    "slice of life",
+    "tetangga",
+    "hubungan sosial",
+    "kehidupan perkotaan",
+    "introspektif"
+  ],
+  "cover": {
+    "prompt": "A steaming ceramic mug of black coffee resting on a weathered wooden porch railing, overlooking a quiet residential street during a soft morning drizzle. In the foreground, a vibrant plastic basket sits near a simple metal fence, surrounded by lush green foliage glistening with morning rain. Pale overcast sky, cinematic composition, shallow depth of field, gentle atmospheric lighting",
+    "style": "Cinematic photography, shallow depth of field, natural color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/satu-keranjang-pakaian-lipat-milik-tetangga-sebelah/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Pak RT menemukan keranjang cucian misterius di depan rumahnya yang ternyata ditinggalkan oleh tetangga sebelah yang kesepian.",
+    "target_emotion": "Haru, hangat, dan reflektif",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "cerpen slice of life",
+      "cerita pendek indonesia",
+      "hubungan tetangga",
+      "kesepian perkotaan",
+      "kisah mengharukan"
+    ]
+  }
+}
