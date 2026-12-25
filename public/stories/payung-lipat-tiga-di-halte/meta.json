@@ -1,0 +1,39 @@
+{
+  "id": "story-1798236867353",
+  "slug": "payung-lipat-tiga-di-halte",
+  "title": "Payung Lipat Tiga di Halte",
+  "genre": "romance subtle",
+  "theme": "Pertemuan singkat di bawah guyuran hujan mengajarkan arti keberanian kecil untuk memulai percakapan bermakna dengan orang asing.",
+  "tone": "melankolis lembut",
+  "language": "id-mixed",
+  "created_at": "2026-12-25T22:14:27.352Z",
+  "updated_at": "2026-12-25T22:14:27.352Z",
+  "status": "published",
+  "tags": [
+    "romance",
+    "hujan",
+    "cihapit",
+    "cerpen",
+    "slice of life",
+    "pertemuan"
+  ],
+  "cover": {
+    "prompt": "An old vintage bus shelter on a quiet street in Jalan Cihapit during a sudden rain shower, raindrops creating ripples in puddles, wet asphalt reflecting the fading orange and deep gray evening sky, graphic design sketchbook and colored pencils resting on a wooden bench inside the shelter, cinematic composition, soft atmospheric lighting, nostalgic mood",
+    "style": "Cinematic photography, shallow depth of field, warm color grading, vintage film grain",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/payung-lipat-tiga-di-halte/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang pekerja lepas grafis dan ilustrator buku anak berbagi momen singkat dan hangat di halte bus tua saat hujan deras melanda Jalan Cihapit.",
+    "target_emotion": "Kehangatan melankolis dan harapan romantis yang tipis",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "romance tipis",
+      "hujan",
+      "cihapit",
+      "cerpen",
+      "pertemuan singkat",
+      "slice of life"
+    ]
+  }
+}
