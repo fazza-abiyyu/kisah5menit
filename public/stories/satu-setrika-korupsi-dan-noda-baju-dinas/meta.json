@@ -1,0 +1,37 @@
+{
+  "id": "story-1798319267894",
+  "slug": "satu-setrika-korupsi-dan-noda-baju-dinas",
+  "title": "Satu Setrika Korupsi dan Noda Baju Dinas",
+  "genre": "dark comedy",
+  "theme": "Sindirian tajam tentang birokrasi kantor saat seorang PNS perfeksionis harus berurusan dengan noda misterius pada seragam atasannya.",
+  "tone": "humoris sinis",
+  "language": "id-mixed",
+  "created_at": "2026-12-26T21:07:47.893Z",
+  "updated_at": "2026-12-26T21:07:47.893Z",
+  "status": "published",
+  "tags": [
+    "birokrasi",
+    "pns",
+    "satir",
+    "dark comedy",
+    "kantor"
+  ],
+  "cover": {
+    "prompt": "An empty bureaucratic office interior on a Monday morning, a row of weathered beige cubicles with stacks of neatly arranged paper files, a steaming ceramic mug of coffee on a wooden desk, gentle morning light filtering through tall vertical blinds, soft pastel color grading, minimalist interior composition, quiet atmosphere",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/satu-setrika-korupsi-dan-noda-baju-dinas/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang PNS perfeksionis menemukan noda misterius di baju atasannya dan mengiranya sebagai bukti korupsi, yang berujung pada kesalahpahaman absurd di ruang rapat.",
+    "target_emotion": "cynical amusement",
+    "reading_time_minutes": 6,
+    "keywords": [
+      "pns",
+      "birokrasi",
+      "satir kantor",
+      "dark comedy",
+      "korupsi fiktif"
+    ]
+  }
+}
