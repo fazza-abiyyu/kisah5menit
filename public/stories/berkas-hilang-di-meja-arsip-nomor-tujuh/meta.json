@@ -1,0 +1,37 @@
+{
+  "id": "story-1798407443554",
+  "slug": "berkas-hilang-di-meja-arsip-nomor-tujuh",
+  "title": "Berkas Hilang di Meja Arsip Nomor Tujuh",
+  "genre": "thriller ringan",
+  "theme": "Seorang pegawai kantor pajak menemukan kejanggalan kecil dalam dokumen tahunan yang membawanya pada investigasi menegangkan di ruang arsip basement.",
+  "tone": "misterius ringan",
+  "language": "id-mixed",
+  "created_at": "2026-12-27T21:37:23.554Z",
+  "updated_at": "2026-12-27T21:37:23.554Z",
+  "status": "published",
+  "tags": [
+    "thriller",
+    "misteri",
+    "kantor pajak",
+    "investigasi",
+    "fiksi pendek"
+  ],
+  "cover": {
+    "prompt": "An empty tax office corridor at night, illuminated by a soft reddish emergency light. A tidy wooden office desk with tall stacks of paper documents and a vintage wall clock showing nine o'clock. Cinematic composition, dramatic lighting, and a quiet, contemplative atmosphere.",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/berkas-hilang-di-meja-arsip-nomor-tujuh/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Baskoro discovers a suspicious fake tax dossier from five years ago in the basement archives, which triggers a digital warning on his computer and a tense cat-and-mouse game in the dark office building.",
+    "target_emotion": "Suspense, tension, curiosity",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "thriller",
+      "kantor pajak",
+      "berkas hilang",
+      "misteri",
+      "investigasi"
+    ]
+  }
+}
