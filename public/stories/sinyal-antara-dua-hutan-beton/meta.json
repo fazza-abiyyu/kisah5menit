@@ -1,0 +1,38 @@
+{
+  "id": "story-1798507143390",
+  "slug": "sinyal-antara-dua-hutan-beton",
+  "title": "Sinyal Antara Dua Hutan Beton",
+  "genre": "sci-fi ringan",
+  "theme": "Menemukan arti komunikasi sejati ketika teknologi penerjemah suara asing rusak di tengah kota.",
+  "tone": "tenang reflektif",
+  "language": "id-mixed",
+  "created_at": "2026-12-29T01:19:03.390Z",
+  "updated_at": "2026-12-29T01:19:03.390Z",
+  "status": "published",
+  "tags": [
+    "sci-fi ringan",
+    "reflektif",
+    "teknologi",
+    "alam",
+    "kota"
+  ],
+  "cover": {
+    "prompt": "An atmospheric urban morning scene at Menteng park, a steaming thermos cup resting on a wooden bench, complex fiber optic cables and communication antennas weaving across a soft golden hour sky, towering concrete architecture in the background, cinematic composition with shallow depth of field, gentle morning mist",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/sinyal-antara-dua-hutan-beton/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang teknisi satelit menemukan koneksi sejati dengan alam ketika alat penerjemahnya rusak di taman kota dan ia membalas siulan burung menggunakan suara aslinya.",
+    "target_emotion": "Ketenangan, refleksi, dan rasa terhubung secara alami.",
+    "reading_time_minutes": 4,
+    "keywords": [
+      "teknologi",
+      "alam",
+      "komunikasi",
+      "taman menteng",
+      "fiksi ilmiah ringan",
+      "refleksi diri"
+    ]
+  }
+}
