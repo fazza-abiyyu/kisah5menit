@@ -1,0 +1,37 @@
+{
+  "id": "story-1798584842806",
+  "slug": "jejak-kaki-basah-di-lorong-pameran",
+  "title": "Jejak Kaki Basah di Lorong Pameran",
+  "genre": "mystery ringan",
+  "theme": "Mengungkap misteri kecil di ruang publik dapat mempertemukan seseorang dengan sudut pandang baru yang menyegarkan tentang kehidupan orang asing.",
+  "tone": "ceria hangat",
+  "language": "id-mixed",
+  "created_at": "2026-12-29T22:54:02.806Z",
+  "updated_at": "2026-12-29T22:54:02.806Z",
+  "status": "published",
+  "tags": [
+    "misteri ringan",
+    "galeri seni",
+    "kucing",
+    "inspirasi",
+    "kehidupan"
+  ],
+  "cover": {
+    "prompt": "An empty traditional Javanese joglo art gallery interior bathed in soft morning sunlight, featuring weathered teak wooden pillars, polished wooden floors reflecting gentle light, traditional clay roof tiles, a bucket of water and cleaning cloth resting neatly on the floor, tranquil atmosphere, cinematic perspective, depth of field",
+    "style": "Cinematic photography, warm color grading, soft natural lighting",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/jejak-kaki-basah-di-lorong-pameran/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang penjaga galeri seni tradisional dan seniman muda memecahkan misteri jejak kaki basah misterius yang ternyata ditinggalkan oleh kucing liar yang mencari tempat berteduh saat hujan.",
+    "target_emotion": "Kehangatan dan empati",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "galeri seni tradisional",
+      "misteri kucing",
+      "cerita pendek hangat",
+      "budaya lokal",
+      "persahabatan"
+    ]
+  }
+}
