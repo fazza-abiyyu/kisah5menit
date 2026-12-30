@@ -1,0 +1,37 @@
+{
+  "id": "story-1798671648622",
+  "slug": "kepulangan-koper-merah",
+  "title": "Kepulangan Koper Merah",
+  "genre": "drama keluarga",
+  "theme": "Menyelesaikan salah paham menahun antar anggota keluarga melalui sebuah warisan benda sederhana yang menyimpan banyak cerita masa lalu.",
+  "tone": "tegang ringan",
+  "language": "id-mixed",
+  "created_at": "2026-12-30T23:00:48.622Z",
+  "updated_at": "2026-12-30T23:00:48.622Z",
+  "status": "published",
+  "tags": [
+    "drama keluarga",
+    "koper merah",
+    "rekonsiliasi",
+    "hubungan ayah dan anak",
+    "cerita pendek keluarga"
+  ],
+  "cover": {
+    "prompt": "An empty long wooden dining table set with porcelain plates and silver spoons, illuminated by soft warm ambient lighting from an overhead chandelier, creating a still and quiet atmosphere in a classic dining room with a blurred background.",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/kepulangan-koper-merah/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Sebuah koper merah usang yang dikirim dari panti jompo membuka rahasia pengorbanan tersembunyi seorang ayah yang selama bertahun-tahun berseteru dengan anak sulungnya.",
+    "target_emotion": "haru",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "kepulangan koper merah",
+      "cerita keluarga",
+      "rekonsiliasi ayah anak",
+      "drama emosional",
+      "sastra indonesia"
+    ]
+  }
+}
