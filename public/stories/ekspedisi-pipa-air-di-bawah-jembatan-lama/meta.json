@@ -1,0 +1,37 @@
+{
+  "id": "story-1798757617279",
+  "slug": "ekspedisi-pipa-air-di-bawah-jembatan-lama",
+  "title": "Ekspedisi Pipa Air di Bawah Jembatan Lama",
+  "genre": "adventure ringan",
+  "theme": "Menemukan keajaiban tak terduga dan arti keberanian kecil melalui penjelajahan lorong drainase kota yang terlupakan.",
+  "tone": "optimis pelan",
+  "language": "id-mixed",
+  "created_at": "2026-12-31T22:53:37.279Z",
+  "updated_at": "2026-12-31T22:53:37.279Z",
+  "status": "published",
+  "tags": [
+    "petualangan",
+    "misteri kota",
+    "bawah tanah",
+    "inspiratif",
+    "fiksi ringan"
+  ],
+  "cover": {
+    "prompt": "An open cylindrical concrete manhole leading downward into a historic colonial-era drainage tunnel, illuminated by a warm beam of light from a modern handheld torch, glistening wet stone surfaces, gentle moisture in the air, vintage industrial architecture, peaceful underground exploration theme",
+    "style": "Cinematic photography, shallow depth of field, warm color grading",
+    "aspect_ratio": "4:5",
+    "image_url": "/stories/ekspedisi-pipa-air-di-bawah-jembatan-lama/cover.png"
+  },
+  "meta": {
+    "plan_summary": "Seorang petugas pemeliharaan saluran air menemukan peta kuno di dinding terowongan, lalu menyusuri pipa tua yang membawanya ke gua bawah tanah rahasia penuh bioluminesensi.",
+    "target_emotion": "rasa takjub, damai, dan terinspirasi",
+    "reading_time_minutes": 5,
+    "keywords": [
+      "ekspedisi",
+      "petualangan bawah tanah",
+      "saluran air",
+      "jembatan lama",
+      "cerita pendek"
+    ]
+  }
+}
